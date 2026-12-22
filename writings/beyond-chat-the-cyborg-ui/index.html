@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Beyond chat the Cyborg UI — Adrien Griveau</title>
+    <link rel="stylesheet" href="../../css/style.css" />
+    <link rel="icon" href="../../favicon.ico" />
+  </head>
+  <body>
+    <main class="content writing">
+      <nav><a href="../../index.html">← Home</a></nav>
+      <article>
+        <h1>Beyond chat the Cyborg UI</h1>
+        <p class="byline"><time datetime="2026-12-22">Dec 22, 2026</time></p>
+        <p>I decided to spend my holidays playing Cyberpunk 2077. Everyone in that game has some piece of machine plugged into them, and at some point it started to feel a bit too close to my day job.</p>
+        <p>I think we are entering the cyborg era of UI design. I like to call it cyborg UI: an interface shared between you and an agent. Today, most of what we have is a chat next to the interface. We can go further.</p>
+        <h2>Chat is for talking</h2>
+        <p>I like chat. It’s a great place to tell an agent what you want.</p>
+        <p>But you talk in one place and the work happens in another. You ask, you wait, you go and check what changed. That’s communication. Collaboration is when you are both in the same area, on the same surface, touching the same thing.</p>
+        <p>This is what I’ve been trying to design at Linear, on Reviews.</p>
+        <h2>Who is touching my stuff?</h2>
+        <p>In Cyberpunk, you share your head with Johnny Silverhand. He has a face, a voice, and a strong opinion about everything. You always know when he’s in the room.</p>
+        <p>An agent in your UI needs the same thing, maybe with fewer opinions. It needs a clear identity, so you can see where it is and what it’s working on. Without that, things just change in front of you, and it feels like you are being overwritten.</p>
+        <h2>We did this before, with humans</h2>
+        <p>Multiplayer tools already solved a version of this. You see a cursor with a name on it, and you know someone is there.</p>
+        <p>But an agent is a strange teammate. It can change ten things at once, and it has no reason to move a cursor around. So I don’t think we can just give it a cursor and call it a day. We need to find what presence looks like for something that doesn’t work like us.</p>
+        <h2>Taking the wheel</h2>
+        <p>I write less and less in the UI myself. The agent does most of it.</p>
+        <p>But sometimes I need to take over. Maybe it’s going in the wrong direction, or maybe it’s just faster if I do it. That moment has to be seamless. I shouldn’t have to stop the agent, go back to the chat and explain what I’m about to do. I should just start doing it.</p>
+        <h2>A sidebar with a new job</h2>
+        <p>I recently shared the new sidebar we designed for Review.</p>
+        <figure class="post">
+          <video controls playsinline preload="none" width="1920" height="1080" aria-label="Review sidebar demo"
+            poster="https://pbs.twimg.com/amplify_video_thumb/2135360084616101888/img/hpJFCwhOh_ueHdn1.jpg"
+            src="https://video.twimg.com/amplify_video/2135360084616101888/vid/avc1/1920x1080/2Q481hBBsDnp_fqR.mp4?tag=29"></video>
+          <figcaption>
+            Review sidebar
+            <a href="https://x.com/Griveau/status/2135360816094269663" aria-label="Review sidebar on X">@Griveau ↗</a>
+          </figcaption>
+        </figure>
+        <p>Before, a sidebar like this was a properties panel. You did some work, then you went there to add properties to it, one by one. It was only as good as the time you spent filling it.</p>
+        <p>Now the agent grabs the information that is already there and updates the properties for you. You don’t really fill the sidebar anymore, you read it. It feels more like a mini dashboard than a properties panel.</p>
+        <p>I think most UI will evolve this way. A lot of what we design today is there to collect information from you. More and more, it will be there to show you where things are, and let you step in when something looks wrong.</p>
+        <h2>Autopilot</h2>
+        <p>We also added something called Autopilot to that sidebar. You turn it on and it takes over the work. But it doesn’t disappear with it. The sidebar shows you how the agent is working, side by side with you.</p>
+        <figure class="post">
+          <img loading="lazy" width="2160" height="1440" alt="Linear’s Autopilot announcement"
+            src="https://pbs.twimg.com/media/HZJExfNa8AAdRB-.jpg?name=orig" />
+          <figcaption>
+            Introducing Autopilot
+            <a href="https://x.com/linear/status/2130841222428364996" aria-label="Introducing Autopilot on X">@linear ↗</a>
+          </figcaption>
+        </figure>
+        <figure class="post">
+          <video controls playsinline preload="none" width="1530" height="644" aria-label="Autopilot icon animation"
+            poster="https://pbs.twimg.com/amplify_video_thumb/2131025874833084417/img/lJqkJjIFcO6YRsqD.jpg"
+            src="https://video.twimg.com/amplify_video/2131025874833084417/vid/avc1/1530x644/22RVwMgF8b2WnTCa.mp4?tag=29"></video>
+          <figcaption>
+            Autopilot icon animation
+            <a href="https://x.com/Griveau/status/2131026770623418548" aria-label="Autopilot icon animation on X">@Griveau ↗</a>
+          </figcaption>
+        </figure>
+        <p>The name comes with a good reference. Pilots have been working side by side with a computer for decades, on something a bit more stressful than a code review.</p>
+        <figure>
+          <a href="https://ibccdigitalarchive.lincoln.ac.uk/collections/document/34027">
+            <img loading="lazy" src="https://ibccdigitalarchive.lincoln.ac.uk/files/original/1535/34027/MJamesEC1385088-160907-030001.jpg" alt="RAF training diagram of the Sperry Gyro Pilot controls" />
+          </a>
+          <figcaption>Sperry Gyro Pilot, RAF training notes, 22 June 1942. Source: <a href="https://ibccdigitalarchive.lincoln.ac.uk/collections/document/34027">IBCC Digital Archive</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>.</figcaption>
+        </figure>
+        <p>This panel was drawn for a Royal Air Force training course in 1942. The rudder, the ailerons and the elevator each have their own switch, so you could give the machine one part of the job and keep the rest. And the notes tell the pilot to engage it slowly, hands still on the controls, to feel if it’s taking over correctly. That’s a handoff, designed more than 80 years ago.</p>
+        <p>You still find that sense of control in a Boeing. The pilot has the final word, and when the computer changes the power, the throttles physically move, right where your hand would be. You see and feel what it’s doing, through the same controls you would use yourself.</p>
+        <p>In 1991, Charles Billings wrote a set of principles for cockpit automation at NASA. My short version: you can’t be in command if you are not involved, and you can’t be involved if you are not informed.</p>
+        <p>That’s what I want from an agent. When it changes something, it should move the same control I would have used, so I can see it happen and put my hand on it at any time.</p>
+        <p>Nobody opens a chat to ask the plane what it’s up to.</p>
+        <h2>You need presence</h2>
+        <p>I started this exercise thinking the problem was showing the agent’s work. If people can see what it does, they will trust it.</p>
+        <p>Then I realized that’s only half of it. You can watch an agent work all day and still feel like a spectator. The interface also has to make sure you are there: that you know where you stand, what is waiting for you, and when you can step in.</p>
+        <h2>The magic part</h2>
+        <p>Chat is not going away. But I don’t think it’s where the most interesting design work is. That work is in all the surfaces we already know, like sidebars, forms and reviews, and in what they become when two of you are using them.</p>
+        <p>We are still early, and a lot of new patterns will emerge from this. When one is nailed properly, you stop thinking about who is doing what. You are just working, and it really feels magical.</p>
+      </article>
+    </main>
+  </body>
+</html>
