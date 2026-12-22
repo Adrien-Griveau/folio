@@ -261,8 +261,11 @@ a:hover {
     margin: 0 0 40px;
 }
 
-.article-cover {
+.writing article img {
     border-radius: 22px;
+}
+
+.article-cover {
     opacity: 0.8;
 }
 
@@ -283,8 +286,11 @@ a:hover {
 }
 
 .post :is(img, video) {
-    border-radius: 8px;
     background: var(--color-border);
+}
+
+.post video {
+    border-radius: 8px;
 }
 
 .post figcaption {
