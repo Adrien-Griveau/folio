@@ -256,7 +256,7 @@ a:hover {
     margin: 0 0 40px;
 }
 
-.writing article img {
+.writing article :is(img, video) {
     border-radius: 22px;
 }
 
@@ -282,10 +282,6 @@ a:hover {
 
 .post :is(img, video) {
     background: var(--color-border);
-}
-
-.post video {
-    border-radius: 8px;
 }
 
 .post figcaption {
