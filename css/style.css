@@ -238,7 +238,12 @@ a:hover {
 }
 
 .writing article h1 {
+    font-family: 'iAWriterQuattroS-Bold', sans-serif;
     margin-bottom: 6px;
+}
+
+.writing article p:not(.byline) {
+    margin-block: 1.6em;
 }
 
 .writing h2 {
@@ -260,7 +265,8 @@ a:hover {
     margin: 2em 0;
 }
 
-.writing img, .post video {
+.writing img, .writing video {
+    max-width: 100%;
     height: auto;
     display: block;
     width: 100%;
